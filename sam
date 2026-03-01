@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Samuel | Senior Graphic Designer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background-color: #0f0f0f;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 40px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 24px;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00ff88;
+        }
+
+        .hero {
+            padding: 100px 10%;
+            text-align: left;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 600px;
+            color: #aaaaaa;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #00ff88;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #00cc6a;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        section h3 {
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .project-card {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-card h4 {
+            margin-bottom: 10px;
+        }
+
+        .project-card p {
+            color: #bbbbbb;
+            font-size: 14px;
+        }
+
+        footer {
+            padding: 40px 10%;
+            text-align: center;
+            color: #777;
+            border-top: 1px solid #222;
+        }
+
+        @media(max-width: 768px) {
+            .hero h2 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Samuel</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Senior Graphic Designer</h2>
+    <p>I design strategic visuals that don’t just look good — they convert, engage, and build brands.</p>
+    <a href="#work" class="btn">View My Work</a>
+</section>
+
+<section id="about">
+    <h3>About Me</h3>
+    <p>
+        I'm a creative designer specializing in branding, packaging, campaign visuals,
+        and strategic design solutions. I combine strong aesthetics with business thinking
+        to create impactful visual communication.
+    </p>
+</section>
+
+<section id="work">
+    <h3>Featured Projects</h3>
+
+    <div class="projects">
+        <div class="project-card">
+            <h4>Solar Campaign Concept</h4>
+            <p>Creative sustainability campaign merging festival emotion with renewable energy visuals.</p>
+        </div>
+
+        <div class="project-card">
+            <h4>Packaging Design</h4>
+            <p>Modern eco-friendly packaging for natural food brand with premium positioning.</p>
+        </div>
+
+        <div class="project-card">
+            <h4>Brand Identity</h4>
+            <p>Complete branding system including logo, typography, color system and brand guidelines.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h3>Contact</h3>
+    <p>Email: yourmail@email.com</p>
+    <p>LinkedIn: linkedin.com/in/yourname</p>
+</section>
+
+<footer>
+    © 2026 Samuel. All Rights Reserved.
+</footer>
+
+</body>
+</html>
